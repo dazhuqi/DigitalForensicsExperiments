@@ -30,7 +30,13 @@ export default defineConfig({
             ]
           },
           { text: 'Lab 8 — Android Forensics', link: '/lab8/' },
-          { text: 'Lab 9 — Email Forensics', link: '/lab9/' }
+          { text: 'Lab 9 — Email Forensics', link: '/lab9/' },
+          {
+            text: 'Lectures & Methodology',
+            items: [
+              { text: 'Conjunction Data Analysis', link: '/lectures/conjunction-data-analysis' }
+            ]
+          }
         ]
       }
     },
@@ -57,7 +63,13 @@ export default defineConfig({
             ]
           },
           { text: 'Lab 8 — Android 移动取证', link: '/zh/lab8/' },
-          { text: 'Lab 9 — 电子邮件取证', link: '/zh/lab9/' }
+          { text: 'Lab 9 — 电子邮件取证', link: '/zh/lab9/' },
+          {
+            text: '专题讲义与方法论',
+            items: [
+              { text: '合取数据分析（Conjunction Data Analysis）', link: '/zh/lectures/conjunction-data-analysis' }
+            ]
+          }
         ]
       }
     }
