@@ -28,7 +28,8 @@ export default defineConfig({
               { text: 'Lab Notes', link: '/lab7/' },
               { text: 'Registry Analysis', link: '/lab7/register-analysis' }
             ]
-          }
+          },
+          { text: 'Lab 8 — Android Forensics', link: '/lab8/' }
         ]
       }
     },
@@ -53,7 +54,8 @@ export default defineConfig({
               { text: '实验笔记', link: '/zh/lab7/' },
               { text: '注册表分析', link: '/zh/lab7/register-analysis' }
             ]
-          }
+          },
+          { text: 'Lab 8 — Android 移动取证', link: '/zh/lab8/' }
         ]
       }
     }
